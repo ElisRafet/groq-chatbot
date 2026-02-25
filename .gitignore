@@ -1,0 +1,18 @@
+# created by virtualenv automatically
+
+# Local environment files (никога да не се качват)
+.env
+.env.*
+
+# Python кеш файлове
+*.pyc
+__pycache__/
+
+# IDE конфигурация
+.idea/
+
+# Части от виртуалната среда (FirstSteps), които не искаш в Git
+FirstSteps/Lib/
+FirstSteps/Include/
+FirstSteps/Scripts/
+FirstSteps/pyvenv.cfg
